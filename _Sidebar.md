@@ -1,5 +1,5 @@
 [Home](https://github.com/CrazyCouple/TActive/wiki/Home/)
 
-Memos:
+How To:
 
 Research:
