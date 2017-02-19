@@ -49,3 +49,7 @@ Not supported by .net core:
 * [Download SDK](https://www.microsoft.com/net/core#windowsvs2015)
 * [.NET Standard Library](https://docs.microsoft.com/en-US/dotnet/articles/standard/library)
 * [Microsoft Virtual Academy - Introduction to .NET Core](https://mva.microsoft.com/en-US/training-courses/introduction-to-net-core-16764?l=DoVafl7yC_7606218965)
+
+### Prototypes:
+* [Core in Classic](https://github.com/CrazyCouple/Prototypes/tree/master/DotNetCore/CoreInClassic)
+* [General](https://github.com/CrazyCouple/Prototypes/tree/master/DotNetCore/General)
