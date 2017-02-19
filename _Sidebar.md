@@ -15,5 +15,7 @@ Research:
 
 >> [RabbitMQ vs MSMQ](https://github.com/CrazyCouple/TActive/wiki/RabbitMQ-vs-MSMQ)
 
+>> [Messaging queues RPC vs direct call](https://github.com/CrazyCouple/TActive/wiki/RabbitMQ-RPC-vs--direct-call)
+
 > [.NET Core](https://github.com/CrazyCouple/TActive/wiki/Research_DotNetCore)
 
