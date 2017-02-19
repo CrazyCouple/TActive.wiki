@@ -1,8 +1,7 @@
 [Home](https://github.com/CrazyCouple/TActive/wiki/Home/)
 
-Workflows:
-
 How To:
+> [Workflow](https://github.com/CrazyCouple/TActive/wiki/Workflow)
 
 Research:
 
