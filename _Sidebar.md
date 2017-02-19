@@ -15,3 +15,5 @@ Research:
 
 >> [RabbitMQ vs MSMQ](https://github.com/CrazyCouple/TActive/wiki/RabbitMQ-vs-MSMQ)
 
+> [.NET Core](https://github.com/CrazyCouple/TActive/wiki/Research_DotNetCore)
+
