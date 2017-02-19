@@ -35,7 +35,7 @@ _**Types of exchanges:**_
 
 ### Resources
 There's a lot of good resources for RabbitMQ related stuff, here is a small collection:
-
+* [RabbitMQ for beginners](https://www.cloudamqp.com/docs/index.html)
 * [RabbitMQ's offical Get Started guide](http://www.rabbitmq.com/getstarted.html)
 * [Mass Transit - A Service Bus Implementation for .NET with RabbitMQ support](http://masstransit-project.com/)
 * [EasyNetQ](https://github.com/EasyNetQ/EasyNetQ/wiki)
