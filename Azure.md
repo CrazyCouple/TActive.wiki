@@ -19,3 +19,12 @@ Service Fabric is agnostic on how you build your service, and you can use any te
 [Azure SQL Database Transact-SQL differences](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-transact-sql-information)
 
 [Great article about migration to Azure SQL](http://itproguru.com/expert/2015/03/how-to-move-or-migrate-sql-server-workload-to-azure-sql-database-cloud-services-or-azure-vm-all-version-of-sql-server-step-by-step/)
+
+## Azure AD
+
+* [What is Azure Active Directory?](https://docs.microsoft.com/en-us/azure/active-directory/active-directory-whatis)
+* [Windows Azure Active Directory vs. Windows Server Active Directory](http://windowsitpro.com/identity-management/windows-azure-active-directory-vs-windows-server-active-directory)
+* [Connect Active Directory with Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/connect/active-directory-aadconnect)
+* [How to migrate existing OU - Structure to new Azure AD](http://stackoverflow.com/questions/40468428/how-to-migrate-existing-ou-structure-to-new-azure-ad)
+
+## [IaaS & PaaS & SaaS](http://robertgreiner.com/2014/03/windows-azure-iaas-paas-saas-overview/)
