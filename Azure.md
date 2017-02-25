@@ -17,3 +17,5 @@ Service Fabric is agnostic on how you build your service, and you can use any te
 ## Azure SQL
 
 [Azure SQL Database Transact-SQL differences](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-transact-sql-information)
+
+[Great article about migration to Azure SQL](http://itproguru.com/expert/2015/03/how-to-move-or-migrate-sql-server-workload-to-azure-sql-database-cloud-services-or-azure-vm-all-version-of-sql-server-step-by-step/)
