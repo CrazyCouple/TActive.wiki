@@ -15,3 +15,5 @@ Service Fabric provides two broad areas to help you build applications that use 
 Service Fabric is agnostic on how you build your service, and you can use any technology.However, it does provide built-in programming APIs that make it easier to build microservices.
 
 ## Azure SQL
+
+[Azure SQL Database Transact-SQL differences](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-transact-sql-information)
